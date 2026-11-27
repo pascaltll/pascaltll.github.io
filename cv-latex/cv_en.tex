@@ -1,0 +1,78 @@
+%!TEX program = xelatex
+%-----------------------------------------------------------------------------
+% CV Juan Carlos Tuesta Llaja ML/NLP Research
+%-----------------------------------------------------------------------------
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.85]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\setsansfont{DejaVu Sans}
+
+%-----------------------------------------------------------------------------
+% Personal data
+%-----------------------------------------------------------------------------
+\name{Juan Carlos}{Tuesta Llaja}
+\title{NLP Researcher / ML Engineer}
+\address{Moscow / Dolgoprudny}{Russia}{}
+\phone[mobile]{+7~925~549-47-58}
+\email{jctuestaa@gmail.com}
+\social[telegram]{@jc\_tuesta}
+\social[github]{pascaltll}
+
+%-----------------------------------------------------------------------------
+% Vertical space compression (fit to one page)
+\setlength{\hintscolumnwidth}{2.3cm}
+\renewcommand{\labelitemi}{--}
+\AtBeginEnvironment{itemize}{\setlength{\itemsep}{0pt}}
+\renewcommand{\baselinestretch}{0.90}
+
+\begin{document}
+\makecvtitle
+\vspace{-0.9cm}
+
+%-----------------------------------------------------------------------------
+\section{Summary}
+\cvitem{}{MIPT Master's graduate (2026) with a strong R\&D focus on NLP and Transformer interpretability. Developed AESOP-RU, a framework for syntactically-controlled text generation and behavioral model auditing. Experienced in the full research lifecycle from data parsing and curation to fine-tuning, experiment tracking, and publishing (Springer Nature). Seeking a Research Scientist or Applied NLP Engineer position. Native Spanish speaker; fluent in Russian, English, and Portuguese.}
+
+%-----------------------------------------------------------------------------
+\section{Education}
+
+\cventry{2024--2026}{M.Sc. in Applied Mathematics and Computer Science (Taught in Russian)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{}
+
+\cventry{2024--2025}{Professional Retraining: Professional Python Development (Taught in Russian)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{Qualification: Programmer (270 hours)}
+
+\cventry{2019--2024}{B.Sc. in Computer Science (Taught in English)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{}
+
+%-----------------------------------------------------------------------------
+\section{Research Experience}
+
+\cventry{2024--2026}{NLP Researcher (AESOP-RU Project)}{MIPT / FRC CSC RAS}{Supervisors: N.V.~Chudova, D.A.~Devyatkin}{}{
+\begin{itemize}
+\item Developed a controlled paraphrase generation method based on ru-BART-large utilizing a custom masked loss objective for partial syntactic control.
+\item Implemented an NLP text processing pipeline using Stanza (SynTagRus model) for dependency parsing and a custom algorithm for dependency-to-phrase structure (DS $\rightarrow$ PS) conversion.
+\item Curated and annotated a training dataset of 815.5k sentence pairs with target syntactic parsing, implementing automated filtering based on token maximum entropy.
+\item Conducted causal probing (behavioral auditing) on 7 frozen Transformer classifiers (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT) to identify architectural vulnerabilities.
+\item Established experimental tracking pipelines (MLflow/WandB) to evaluate generation quality and model robustness using BERTScore, chrF++, ROUGE-L, BLEU, and Tree Edit Distance (TED).
+\item Experimentally demonstrated that bidirectional encoders rely heavily on lexical features, whereas causal decoders are critically vulnerable to syntactic noise in prefixes.
+\end{itemize}
+}
+
+%-----------------------------------------------------------------------------
+\section{Publications}
+
+\cvitem{2026}{\textbf{AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers.} Tuesta Llaja, J.C., Chudova, N.V., Devyatkin, D.A. In: \textit{Advances in Neural Computation, Machine Learning, and Cognitive Research X}, \textit{Studies in Computational Intelligence}, Springer Nature (eBook ISBN: 978-3-032-43720-4; Print ISBN: 978-3-032-43719-8). Oral presentation, Neuroinformatics-2026, Dolgoprudny (ВАК Level-1).}
+\cvitem{2026}{\textbf{Behavioral auditing of Russian-language Transformer classifiers under syntactic masking.} Tuesta Llaja, J.C., et al. \textit{ИТиВС РАН}, Issue 4 (ВАК Level-3).}
+
+%-----------------------------------------------------------------------------
+\section{Technical Skills}
+
+\cvitem{ML / NLP}{Transformers (BART, BERT, GPT), Fine-tuning, Causal Probing, Syntactic Parsing, Masked Language Modeling}
+\cvitem{Tech Stack}{Python, C++, SQL, PyTorch, Hugging Face (Transformers, Datasets, Accelerate), Stanza, SpaCy, MLflow/WandB, pandas, matplotlib, Docker, Git}
+\cvitem{Model Evaluation}{BERTScore, ROUGE-L, BLEU, chrF++, Tree Edit Distance (TED)}
+\cvitem{Languages}{Spanish (Native), Russian (C1 / Fluent), English (Fluent), Portuguese (Fluent)}
+
+\end{document}

@@ -1,0 +1,77 @@
+%!TEX program = xelatex
+%-----------------------------------------------------------------------------
+% CV Juan Carlos Tuesta Llaja ML/NLP Research
+%-----------------------------------------------------------------------------
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.85]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\setsansfont{DejaVu Sans}
+
+%-----------------------------------------------------------------------------
+% Personal data
+%-----------------------------------------------------------------------------
+\name{Хуан Карлос}{Туеста Льаха}
+\title{NLP-исследователь / ML-инженер}
+\address{Москва / Долгопрудный}{Россия}{}
+\phone[mobile]{+7~925~549-47-58}
+\email{jctuestaa@gmail.com}
+\social[telegram]{@jc\_tuesta}
+\social[github]{pascaltll}
+
+%-----------------------------------------------------------------------------
+\setlength{\hintscolumnwidth}{2.3cm}
+\renewcommand{\labelitemi}{--}
+\AtBeginEnvironment{itemize}{\setlength{\itemsep}{0pt}}
+\renewcommand{\baselinestretch}{0.87}
+
+\begin{document}
+\makecvtitle
+\vspace{-0.8cm}
+
+%-----------------------------------------------------------------------------
+\section{О себе}
+\cvitem{}{Выпускник магистратуры МФТИ (2026) с фокусом на R\&D в области NLP и интерпретируемости трансформерных моделей. Разработал AESOP-RU, фреймворк для синтаксически контролируемой генерации текстов и поведенческого аудита моделей. Имею опыт полного цикла исследований от сбора данных до fine-tuning, трекинга экспериментов и публикации результатов (Springer Nature). Ищу позицию исследователя (Research Scientist) или прикладного NLP-инженера.}
+
+%-----------------------------------------------------------------------------
+\section{Образование}
+
+\cventry{2024--2026}{Магистратура: Прикладная математика и информатика (на русском языке)}{МФТИ (ФПМИ)}{}{}{}
+
+\cventry{2024--2025}{Профессиональная переподготовка: Профессиональная разработка на Python (на русском языке)}{МФТИ}{}{}{Квалификация: Программист (270 ак. часов)}
+
+\cventry{2019--2024}{Бакалавриат: Компьютерные науки (англоязычная программа)}{МФТИ (ФПМИ)}{}{}{}
+
+%-----------------------------------------------------------------------------
+\section{Научно-исследовательский опыт}
+
+\cventry{2024--2026}{NLP-исследователь (проект AESOP-RU)}{МФТИ / ФИЦ ИУ РАН}{Научные руководители: к.ф.-м.н. Н.В.~Чудова, д.т.н. Д.А.~Девяткин}{}{
+\begin{itemize}
+\item Разработал метод контролируемого перефразирования на базе ru-BART-large с кастомной функцией потерь (masked loss) для частичного контроля синтаксиса.
+\item Реализовал NLP-пайплайн для обработки текстов с использованием Stanza (модель SynTagRus) для dependency-парсинга и алгоритма конвертации в phrase-структуры (DS $\rightarrow$ PS).
+\item Собрал и разметил обучающий датасет на 815,5 тыс. пар предложений с целевой синтаксической разметкой, внедрив автоматическую фильтрацию по порогу максимальной энтропии токенов.
+\item Провёл causal probing (поведенческий аудит) 7 замороженных трансформерных классификаторов (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT) для выявления уязвимостей.
+\item Настроил пайплайн экспериментов (MLflow/WandB) для комплексной оценки качества генерации и устойчивости моделей с помощью метрик BERTScore, chrF++, ROUGE-L, BLEU и Tree Edit Distance (TED).
+\item Экспериментально доказал, что двунаправленные энкодеры опираются на лексические признаки, тогда как каузальные декодеры критически уязвимы к синтаксическому шуму в префиксах.
+\end{itemize}
+}
+
+%-----------------------------------------------------------------------------
+\section{Публикации}
+
+\cvitem{2026}{\textbf{AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers.} Tuesta Llaja, J.C., Chudova, N.V., Devyatkin, D.A. В сб.: \textit{Advances in Neural Computation, Machine Learning, and Cognitive Research X}, \textit{Studies in Computational Intelligence}, Springer Nature (eBook ISBN: 978-3-032-43720-4; Print ISBN: 978-3-032-43719-8). Устный доклад, Neuroinformatics-2026, г. Долгопрудный (ВАК К1).}
+\cvitem{2026}{\textbf{Аудит поведения русскоязычных трансформерных классификаторов при синтаксическом маскировании.} Туэста Льяха, Х.К. и др. \textit{ИТиВС РАН}, выпуск 4 (ВАК К3).}
+
+%-----------------------------------------------------------------------------
+\section{Технические навыки}
+
+\cvitem{ML / NLP}{Трансформеры (BART, BERT, GPT), Fine-tuning, Causal Probing, Синтаксический парсинг, Masked Language Modeling}
+\cvitem{Стек технологий}{Python, C++, SQL, PyTorch, Hugging Face (Transformers, Datasets, Accelerate), Stanza, SpaCy, MLflow/WandB, pandas, matplotlib, Docker, Git}
+\cvitem{Оценка моделей}{BERTScore, ROUGE-L, BLEU, chrF++, Tree Edit Distance (TED)}
+\cvitem{Языки}{Испанский (Родной), Русский (С1 / Свободное владение), Английский (Свободное владение), Португальский (Свободное владение)}
+
+\end{document}

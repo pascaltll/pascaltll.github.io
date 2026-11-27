@@ -1,23 +1,31 @@
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
-SRC="../../proyectos/job-search-tracker/cv-latex/cv_en.pdf"
-DEST="assets/cv_en.pdf"
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CV_DIR="$ROOT_DIR/cv-latex"
+ASSETS_DIR="$ROOT_DIR/assets"
 
-if [ ! -f "$SRC" ]; then
-    echo "Error: No se encontró el archivo en $SRC"
-    exit 1
-fi
+mkdir -p "$ASSETS_DIR"
 
-cp "$SRC" "$DEST"
-echo "✓ PDF copiado."
-
-git add "$DEST"
-
-if git diff --staged --quiet; then
-    echo "• El PDF no tiene cambios respecto a la última versión en Git."
+if [[ -f "$CV_DIR/compile.sh" ]]; then
+  echo "Running cv-latex/compile.sh..."
+  (cd "$CV_DIR" && bash ./compile.sh)
 else
-    git commit -m "chore: actualizar cv_en.pdf"
-    git push origin main
-    echo "✓ Cambios desplegados en GitHub Pages."
+  for lang in ru en; do
+    tex_file="$CV_DIR/cv_${lang}.tex"
+    log_file="$CV_DIR/cv_${lang}.compile.log"
+    echo "Compiling $tex_file with xelatex..."
+    xelatex -interaction=nonstopmode -output-directory="$CV_DIR" "$tex_file" > "$log_file" 2>&1
+    xelatex -interaction=nonstopmode -output-directory="$CV_DIR" "$tex_file" >> "$log_file" 2>&1
+  done
 fi
+
+for pdf_name in cv_en.pdf cv_ru.pdf; do
+  if [[ ! -f "$CV_DIR/$pdf_name" ]]; then
+    echo "Error: expected $CV_DIR/$pdf_name was not generated." >&2
+    exit 1
+  fi
+  cp -f "$CV_DIR/$pdf_name" "$ASSETS_DIR/$pdf_name"
+done
+
+echo "CVs compiled and synced to $ASSETS_DIR (cv_en.pdf and cv_ru.pdf)."
