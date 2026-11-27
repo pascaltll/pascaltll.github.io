@@ -1,34 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Juan Carlos Tuesta Llaja - NLP & LLM Researcher">
-  
-  <!-- OpenGraph Meta Tags para Telegram / LinkedIn / Twitter -->
-  <meta property="og:title" content="Juan Carlos Tuesta Llaja | NLP Researcher">
-  <meta property="og:description" content="M.Sc. at MIPT specializing in Transformer interpretability, behavioral auditing, and syntactic control.">
+  <meta name="description" content="Хуан Карлос Туеста Льаха — NLP-исследователь и ML-инженер">
+
+  <meta property="og:title" content="Хуан Карлос Туеста Льаха | NLP-исследователь">
+  <meta property="og:description" content="Выпускник магистратуры МФТИ: интерпретируемость трансформеров, поведенческий аудит и синтаксический контроль.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://pascaltll.github.io/">
-  
-  <title>Juan Carlos Tuesta Llaja | NLP Researcher</title>
+
+  <title id="page-title">Хуан Карлос Туеста Льаха | NLP-исследователь</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="ascii-bg" aria-hidden="true"></div>
 
   <header class="hero">
-    <div class="status-badge">NLP / LLM Researcher</div>
-    <h1>Juan Carlos Tuesta Llaja</h1>
-    <p class="subtitle">M.Sc. in Applied Mathematics & Computer Science &bull; MIPT</p>
-    <p class="bio">
-      Specializing in <strong>model interpretability</strong>, <strong>behavioral auditing</strong>, and <strong>syntactic control</strong> of Transformer-based language models. Author of the AESOP-RU framework for causal disruption analysis across autoregressive and masked architectures.
+    <div class="hero-top">
+      <div class="status-badge" data-i18n="badge">NLP / LLM Исследователь</div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-ru" class="lang-btn active" onclick="setLanguage('ru')">RU</button>
+        <button type="button" id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
+      </div>
+    </div>
+
+    <h1 data-i18n="name">Хуан Карлос Туеста Льаха</h1>
+    <p class="subtitle" data-i18n="subtitle">Магистр прикладной математики и информатики &bull; МФТИ</p>
+    <p class="bio" data-i18n-html="bio">
+      Специализируюсь на <strong>интерпретируемости моделей</strong>, <strong>поведенческом аудите</strong> и <strong>синтаксическом контроле</strong> трансформерных языковых моделей. Автор фреймворка AESOP-RU для анализа причинно-следственных нарушений в авторегрессивных и маскированных архитектурах.
     </p>
 
     <div class="contact-links">
-      <a href="mailto:jctuestaa@gmail.com" class="btn">Email</a>
-      <a href="https://github.com/pascaltll" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://t.me/jc_tuesta" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Telegram</a>
-      <a href="assets/cv_en.pdf" class="btn btn-accent" download>Download CV (PDF)</a>
+      <a href="mailto:jctuestaa@gmail.com" class="btn" data-i18n="btnEmail">Почта</a>
+      <a href="https://github.com/pascaltll" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="btnGithub">GitHub</a>
+      <a href="https://t.me/jc_tuesta" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="btnTelegram">Telegram</a>
+      <a id="cv-download-btn" href="assets/cv_ru.pdf" class="btn btn-accent" download data-i18n="btnCv">Скачать резюме (PDF)</a>
     </div>
   </header>
 
@@ -37,20 +44,20 @@
     <!-- RESEARCH HIGHLIGHT -->
     <section class="section">
       <div class="section-header">
-        <h2>Primary Research Project</h2>
+        <h2 data-i18n="secProject">Ключевой исследовательский проект</h2>
       </div>
 
       <article class="card">
         <div class="card-header">
           <div>
-            <h3>AESOP-RU: Syntactic Paraphrase Auditing Framework</h3>
-            <p class="meta">MIPT & FRC CSC RAS (2024 – 2026) | Supervised by N.V. Chudova, D.A. Devyatkin</p>
+            <h3 data-i18n="projTitle">AESOP-RU: Фреймворк аудита синтаксического перефразирования</h3>
+            <p class="meta" data-i18n="projMeta">МФТИ и ФИЦ ИУ РАН (2024 – 2026) | Научные руководители: Н.В. Чудова, Д.А. Девяткин</p>
           </div>
-          <span class="pill">Framework</span>
+          <span class="pill" data-i18n="projPill">Фреймворк</span>
         </div>
-        
-        <p class="card-desc">
-          Designed and trained <strong>AESOP-RU</strong>, a <code>ru-BART-large</code> architecture fine-tuned with a custom masked-loss objective enforcing SynTagRus dependency-grammar constraints. Produces fine-grained syntactic paraphrases without altering lexical semantics across ~815k sentence pairs.
+
+        <p class="card-desc" data-i18n-html="projDesc">
+          Разработал и обучил <strong>AESOP-RU</strong> на базе архитектуры <code>ru-BART-large</code> с кастомной функцией потерь (masked loss) для контроля синтаксиса по грамматике зависимостей SynTagRus. Генерирует синтаксически контролируемые перефразирования без потери лексического смысла на корпусе ~815,5 тыс. пар предложений.
         </p>
       </article>
     </section>
@@ -58,42 +65,48 @@
     <!-- PUBLICATIONS -->
     <section class="section">
       <div class="section-header">
-        <h2>Publications</h2>
+        <h2 data-i18n="secPubs">Публикации</h2>
       </div>
 
       <div class="card-stack">
         <article class="card">
           <div class="card-header-flex">
-            <span class="badge badge-oral">Oral Presentation</span>
-            <button class="btn-bibtex" onclick="copyBibtex('bib1', this)">Cite (BibTeX)</button>
+            <span class="badge badge-oral" data-i18n="pub1Badge">Опубликовано &bull; Устный доклад</span>
+            <button type="button" class="btn-bibtex" onclick="copyBibtex('bib1', this)" data-i18n="citeBtn">Цитировать (BibTeX)</button>
           </div>
           <h3>AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers</h3>
           <p class="pub-authors">Tuesta Llaja, J.C., Chudova, N.V., Devyatkin, D.A.</p>
-          <p class="pub-venue"><em>Studies in Computational Intelligence</em>, Springer. Presented at <strong>Neuroinformatics-2026</strong>.</p>
-          
-          <pre id="bib1" class="hidden-bibtex">@inproceedings{tuesta2026aesop,
+          <p class="pub-venue" data-i18n-html="pub1Venue">
+            В сб.: <em>Advances in Neural Computation, Machine Learning, and Cognitive Research X</em>, <em>Studies in Computational Intelligence</em>, Springer Nature (2026). eBook ISBN: <code>978-3-032-43720-4</code> &bull; Print ISBN: <code>978-3-032-43719-8</code> &bull; Доклад на конференции <strong>Нейроинформатика-2026</strong> (г. Долгопрудный).
+          </p>
+
+          <pre id="bib1" class="hidden-bibtex">@incollection{tuesta2026aesop,
   title={AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers},
-  author={Tuesta Llaja, J.C. and Chudova, N.V. and Devyatkin, D.A.},
-  booktitle={Studies in Computational Intelligence},
+  author={Tuesta Llaja, Juan Carlos and Chudova, N.V. and Devyatkin, D.A.},
+  booktitle={Advances in Neural Computation, Machine Learning, and Cognitive Research X},
+  series={Studies in Computational Intelligence},
   year={2026},
-  publisher={Springer},
-  note={Oral Presentation, Neuroinformatics-2026}
+  publisher={Springer Nature},
+  isbn={978-3-032-43720-4},
+  note={Presented at XXVIII International Conference Neuroinformatics-2026, Dolgoprudny}
 }</pre>
         </article>
 
         <article class="card">
           <div class="card-header-flex">
-            <span class="badge badge-journal">Journal Paper</span>
-            <button class="btn-bibtex" onclick="copyBibtex('bib2', this)">Cite (BibTeX)</button>
+            <span class="badge badge-journal" data-i18n="pub2Badge">Статья в журнале</span>
+            <button type="button" class="btn-bibtex" onclick="copyBibtex('bib2', this)" data-i18n="citeBtn">Цитировать (BibTeX)</button>
           </div>
           <h3>Behavioral Auditing of Russian-Language Transformer Classifiers Under Syntactic Masking</h3>
           <p class="pub-authors">Tuesta Llaja, J.C., et al.</p>
-          <p class="pub-venue"><em>ИТИВС РАН</em>, Issue 4, 2026.</p>
-          
+          <p class="pub-venue" data-i18n-html="pub2Venue">
+            <em>ИТиВС РАН</em>, выпуск 4, 2026.
+          </p>
+
           <pre id="bib2" class="hidden-bibtex">@article{tuesta2026behavioral,
   title={Behavioral auditing of Russian-language Transformer classifiers under syntactic masking},
   author={Tuesta Llaja, J.C. and others},
-  journal={ИТИВС РАН},
+  journal={ИТиВС РАН},
   number={4},
   year={2026}
 }</pre>
@@ -104,33 +117,33 @@
     <!-- RESEARCH NOTES & MATERIALS -->
     <section class="section">
       <div class="section-header">
-        <h2>Research Notes & Materials</h2>
+        <h2 data-i18n="secNotes">Заметки и материалы</h2>
       </div>
 
       <div class="grid-3">
         <div class="card">
-          <h4>Current Research Ideas</h4>
-          <p class="card-desc" style="font-size: 0.85rem; margin-bottom: 0.5rem;">Drafts and hypotheses I am currently exploring in my local lab setup:</p>
+          <h4 data-i18n="note1Title">Текущие исследовательские идеи</h4>
+          <p class="card-desc" style="font-size: 0.85rem; margin-bottom: 0.5rem;" data-i18n="note1Intro">Гипотезы и черновики, которые я исследую в локальной лаборатории:</p>
           <ul class="clean-list">
-            <li>Mapping causal pathways of syntax reliance in causal decoders versus masked encoders.</li>
-            <li>Adversarial grammar perturbations using freezing techniques on early Transformer layers.</li>
+            <li data-i18n="note1Item1">Картирование причинных путей опоры на синтаксис в каузальных декодерах и маскированных энкодерах.</li>
+            <li data-i18n="note1Item2">Состязательные синтаксические возмущения с заморозкой ранних слоёв трансформеров.</li>
           </ul>
         </div>
 
         <div class="card">
-          <h4>Core Study Stack</h4>
+          <h4 data-i18n="note2Title">Базовый стек изучения</h4>
           <ul class="clean-list">
-            <li><strong>Transformer Circuit Thread</strong> (Anthropic) — Reverse-engineering induction circuits.</li>
-            <li><strong>Representation Engineering</strong> (Zou et al.) — Concept vectors and activation steering.</li>
-            <li><strong>SynTagRus Guidelines</strong> — Formal Russian dependency treebanks.</li>
+            <li data-i18n-html="note2Item1"><strong>Transformer Circuit Thread</strong> (Anthropic) — обратный инжиниринг индукционных контуров.</li>
+            <li data-i18n-html="note2Item2"><strong>Representation Engineering</strong> (Zou et al.) — векторы концептов и управление активациями.</li>
+            <li data-i18n-html="note2Item3"><strong>SynTagRus Guidelines</strong> — разметка синтаксических зависимостей русского языка.</li>
           </ul>
         </div>
 
         <div class="card">
-          <h4>Suggested Reading</h4>
+          <h4 data-i18n="note3Title">Рекомендуемая литература</h4>
           <ul class="clean-list">
-            <li><strong>Understanding Deep Learning</strong> (Prince) — Outstanding intuition for attention dynamics.</li>
-            <li><strong>Speech and Language Processing</strong> (Jurafsky & Martin) — The definitive reference for formal grammars.</li>
+            <li data-i18n-html="note3Item1"><strong>Understanding Deep Learning</strong> (Prince) — отличная интуиция по динамике внимания.</li>
+            <li data-i18n-html="note3Item2"><strong>Speech and Language Processing</strong> (Jurafsky &amp; Martin) — фундаментальный справочник по формальным грамматикам.</li>
           </ul>
         </div>
       </div>
@@ -139,15 +152,126 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Juan Carlos Tuesta Llaja &bull; Hosted on GitHub Pages</p>
+    <p data-i18n="footer">&copy; 2026 Хуан Карлос Туеста Льаха &bull; Размещено на GitHub Pages</p>
   </footer>
 
+  <script src="js/black-hole-bg.js" defer></script>
   <script>
+    const translations = {
+      ru: {
+        pageTitle: "Хуан Карлос Туеста Льаха | NLP-исследователь",
+        badge: "NLP / LLM Исследователь",
+        name: "Хуан Карлос Туеста Льаха",
+        subtitle: "Магистр прикладной математики и информатики • МФТИ",
+        bio: "Специализируюсь на <strong>интерпретируемости моделей</strong>, <strong>поведенческом аудите</strong> и <strong>синтаксическом контроле</strong> трансформерных языковых моделей. Автор фреймворка AESOP-RU для анализа причинно-следственных нарушений в авторегрессивных и маскированных архитектурах.",
+        btnEmail: "Почта",
+        btnGithub: "GitHub",
+        btnTelegram: "Telegram",
+        btnCv: "Скачать резюме (PDF)",
+        cvHref: "assets/cv_ru.pdf",
+        secProject: "Ключевой исследовательский проект",
+        projTitle: "AESOP-RU: Фреймворк аудита синтаксического перефразирования",
+        projMeta: "МФТИ и ФИЦ ИУ РАН (2024 – 2026) | Научные руководители: Н.В. Чудова, Д.А. Девяткин",
+        projPill: "Фреймворк",
+        projDesc: "Разработал и обучил <strong>AESOP-RU</strong> на базе архитектуры <code>ru-BART-large</code> с кастомной функцией потерь (masked loss) для контроля синтаксиса по грамматике зависимостей SynTagRus. Генерирует синтаксически контролируемые перефразирования без потери лексического смысла на корпусе ~815,5 тыс. пар предложений.",
+        secPubs: "Публикации",
+        pub1Badge: "Опубликовано • Устный доклад",
+        pub1Venue: "В сб.: <em>Advances in Neural Computation, Machine Learning, and Cognitive Research X</em>, <em>Studies in Computational Intelligence</em>, Springer Nature (2026). eBook ISBN: <code>978-3-032-43720-4</code> • Print ISBN: <code>978-3-032-43719-8</code> • Доклад на конференции <strong>Нейроинформатика-2026</strong> (г. Долгопрудный).",
+        pub2Badge: "Статья в журнале",
+        pub2Venue: "<em>ИТиВС РАН</em>, выпуск 4, 2026.",
+        citeBtn: "Цитировать (BibTeX)",
+        copiedBtn: "Скопировано!",
+        secNotes: "Заметки и материалы",
+        note1Title: "Текущие исследовательские идеи",
+        note1Intro: "Гипотезы и черновики, которые я исследую в локальной лаборатории:",
+        note1Item1: "Картирование причинных путей опоры на синтаксис в каузальных декодерах и маскированных энкодерах.",
+        note1Item2: "Состязательные синтаксические возмущения с заморозкой ранних слоёв трансформеров.",
+        note2Title: "Базовый стек изучения",
+        note2Item1: "<strong>Transformer Circuit Thread</strong> (Anthropic) — обратный инжиниринг индукционных контуров.",
+        note2Item2: "<strong>Representation Engineering</strong> (Zou et al.) — векторы концептов и управление активациями.",
+        note2Item3: "<strong>SynTagRus Guidelines</strong> — разметка синтаксических зависимостей русского языка.",
+        note3Title: "Рекомендуемая литература",
+        note3Item1: "<strong>Understanding Deep Learning</strong> (Prince) — отличная интуиция по динамике внимания.",
+        note3Item2: "<strong>Speech and Language Processing</strong> (Jurafsky & Martin) — фундаментальный справочник по формальным грамматикам.",
+        footer: "© 2026 Хуан Карлос Туеста Льаха • Размещено на GitHub Pages"
+      },
+      en: {
+        pageTitle: "Juan Carlos Tuesta Llaja | NLP Researcher",
+        badge: "NLP / LLM Researcher",
+        name: "Juan Carlos Tuesta Llaja",
+        subtitle: "M.Sc. in Applied Mathematics & Computer Science • MIPT",
+        bio: "Specializing in <strong>model interpretability</strong>, <strong>behavioral auditing</strong>, and <strong>syntactic control</strong> of Transformer-based language models. Author of the AESOP-RU framework for causal disruption analysis across autoregressive and masked architectures.",
+        btnEmail: "Email",
+        btnGithub: "GitHub",
+        btnTelegram: "Telegram",
+        btnCv: "Download CV (PDF)",
+        cvHref: "assets/cv_en.pdf",
+        secProject: "Primary Research Project",
+        projTitle: "AESOP-RU: Syntactic Paraphrase Auditing Framework",
+        projMeta: "MIPT & FRC CSC RAS (2024 – 2026) | Supervised by N.V. Chudova, D.A. Devyatkin",
+        projPill: "Framework",
+        projDesc: "Designed and trained <strong>AESOP-RU</strong>, a <code>ru-BART-large</code> architecture fine-tuned with a custom masked-loss objective enforcing SynTagRus dependency-grammar constraints. Produces fine-grained syntactic paraphrases without altering lexical semantics across ~815.5k sentence pairs.",
+        secPubs: "Publications",
+        pub1Badge: "Published • Oral Presentation",
+        pub1Venue: "In: <em>Advances in Neural Computation, Machine Learning, and Cognitive Research X</em>, <em>Studies in Computational Intelligence</em>, Springer Nature (2026). eBook ISBN: <code>978-3-032-43720-4</code> • Print ISBN: <code>978-3-032-43719-8</code> • Presented at <strong>Neuroinformatics-2026</strong> (Dolgoprudny).",
+        pub2Badge: "Journal Paper",
+        pub2Venue: "<em>ИТиВС РАН</em>, Issue 4, 2026.",
+        citeBtn: "Cite (BibTeX)",
+        copiedBtn: "Copied!",
+        secNotes: "Research Notes & Materials",
+        note1Title: "Current Research Ideas",
+        note1Intro: "Drafts and hypotheses I am currently exploring in my local lab setup:",
+        note1Item1: "Mapping causal pathways of syntax reliance in causal decoders versus masked encoders.",
+        note1Item2: "Adversarial grammar perturbations using freezing techniques on early Transformer layers.",
+        note2Title: "Core Study Stack",
+        note2Item1: "<strong>Transformer Circuit Thread</strong> (Anthropic) — Reverse-engineering induction circuits.",
+        note2Item2: "<strong>Representation Engineering</strong> (Zou et al.) — Concept vectors and activation steering.",
+        note2Item3: "<strong>SynTagRus Guidelines</strong> — Formal Russian dependency treebanks.",
+        note3Title: "Suggested Reading",
+        note3Item1: "<strong>Understanding Deep Learning</strong> (Prince) — Outstanding intuition for attention dynamics.",
+        note3Item2: "<strong>Speech and Language Processing</strong> (Jurafsky & Martin) — The definitive reference for formal grammars.",
+        footer: "© 2026 Juan Carlos Tuesta Llaja • Hosted on GitHub Pages"
+      }
+    };
+
+    let currentLang = "ru";
+
+    function setLanguage(lang) {
+      if (!translations[lang]) return;
+      currentLang = lang;
+      const dict = translations[lang];
+
+      document.documentElement.lang = lang;
+      document.getElementById("page-title").textContent = dict.pageTitle;
+      document.getElementById("btn-ru").classList.toggle("active", lang === "ru");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+
+      const cvBtn = document.getElementById("cv-download-btn");
+      if (cvBtn) {
+        cvBtn.href = dict.cvHref;
+      }
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.textContent = dict[key];
+        }
+      });
+
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+    }
+
     function copyBibtex(elementId, btnElement) {
       const textToCopy = document.getElementById(elementId).innerText;
+      const dict = translations[currentLang] || translations.ru;
       navigator.clipboard.writeText(textToCopy).then(() => {
-        const originalText = btnElement.innerText;
-        btnElement.innerText = "Copied!";
+        const originalText = dict.citeBtn;
+        btnElement.innerText = dict.copiedBtn;
         btnElement.style.borderColor = "#3fb950";
         btnElement.style.color = "#3fb950";
         setTimeout(() => {
