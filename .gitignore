@@ -1,0 +1,21 @@
+# Archivos auxiliares y logs de LaTeX
+*.aux
+*.log
+*.compile.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# Carpetas auxiliares o borradores locales en cv-latex
+cv-latex/experiencian/
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+*.swp
+*~
