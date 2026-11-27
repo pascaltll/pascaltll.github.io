@@ -1,0 +1,78 @@
+%!TEX program = xelatex
+%-----------------------------------------------------------------------------
+% CV Juan Carlos Tuesta Llaja - Enfoque Ingeniería ML/NLP (Español)
+%-----------------------------------------------------------------------------
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.86]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\setsansfont{DejaVu Sans}
+
+%-----------------------------------------------------------------------------
+% Datos personales
+%-----------------------------------------------------------------------------
+\name{Juan Carlos}{Tuesta Llaja}
+\title{Ingeniero ML / NLP Aplicado}
+\address{Moscú / Dolgoprudny}{Rusia}{}
+\phone[mobile]{+7~925~549-47-58}
+\email{jctuestaa@gmail.com}
+\social[telegram]{@jc\_tuesta}
+\social[github]{pascaltll}
+
+%-----------------------------------------------------------------------------
+% Ajuste visual equilibrado (1 página)
+%-----------------------------------------------------------------------------
+\setlength{\hintscolumnwidth}{2.4cm}
+\renewcommand{\labelitemi}{--}
+\AtBeginEnvironment{itemize}{\setlength{\itemsep}{1.5pt}}
+\renewcommand{\baselinestretch}{0.95}
+
+\begin{document}
+\makecvtitle
+\vspace{-0.4cm}
+
+%-----------------------------------------------------------------------------
+\section{Perfil Profesional}
+\cvitem{}{Ingeniero de ML y NLP egresado de maestría del MIPT (2026) con experiencia en construcción de pipelines de datos, \textit{fine-tuning} de modelos Transformer y evaluación reproducible de sistemas de lenguaje. Desarrollé AESOP-RU sobre \texttt{ru-BART-large} con un corpus de 815,5 mil pares de oraciones y seguimiento en MLflow/WandB. Español nativo; fluido en ruso (C1), inglés y portugués.}
+
+%-----------------------------------------------------------------------------
+\section{Educación}
+
+\cventry{2024--2026}{M.Sc. en Matemática Aplicada e Informática (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{}
+
+\cventry{2020--2024}{B.Sc. en Ciencias de la Computación (en inglés)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{}
+
+\cventry{2024--2025}{Reentrenamiento profesional: Desarrollo Profesional en Python (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Calificación: Programador (270 horas)}
+
+%-----------------------------------------------------------------------------
+\section{Experiencia Técnica y de Proyectos}
+
+\cventry{2024--2026}{Investigador / Ingeniero NLP (Proyecto AESOP-RU)}{MIPT / FRC CSC RAS}{Directores: N.V.~Chudova, D.A.~Devyatkin}{}{
+\begin{itemize}
+\item Diseñé y entrené modelos de generación controlada sobre ru-BART-large con función de pérdida enmascarada (\textit{masked loss}) para imponer restricciones sintácticas.
+\item Construí pipelines reproducibles de procesamiento lingüístico con Stanza (SynTagRus) y spaCy, incluyendo conversión de dependencias a estructura sintagmática ($\text{DS} \rightarrow \text{PS}$) y filtrado automático por entropía máxima de token.
+\item Procesé y estructuré un dataset de 815,5 mil pares de oraciones y automatice suites de evaluación sobre 7 arquitecturas Transformer (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT).
+\item Integré registro y trazabilidad de experimentos con MLflow y WandB utilizando métricas automáticas y estructurales (BERTScore, chrF++, ROUGE-L, BLEU y TED).
+\item Publiqué los resultados en Springer Nature (\textit{Studies in Computational Intelligence}, 2026) con presentación oral en Neuroinformatics-2026.
+\end{itemize}
+}
+
+%-----------------------------------------------------------------------------
+\section{Publicaciones y Ponencias}
+
+\cvitem{2026}{\textbf{AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers.} Tuesta Llaja, J.C., Chudova, N.V., Devyatkin, D.A. \textit{Studies in Computational Intelligence}, Springer Nature (ISBN: 978-3-032-43720-4 / 978-3-032-43719-8); ponencia oral en Neuroinformatics-2026 (VAK Nivel-1).}
+\cvitem{2026}{\textbf{Behavioral auditing of Russian-language Transformer classifiers under syntactic masking.} Tuesta Llaja, J.C., et al. \textit{ИТиВС РАН}, núm. 4 (VAK Nivel-3).}
+
+%-----------------------------------------------------------------------------
+\section{Stack Técnico}
+
+\cvitem{Lenguajes y Core}{Python, C++, SQL, Git, Docker}
+\cvitem{ML y NLP}{PyTorch, Hugging Face (Transformers, Datasets, Accelerate), Stanza, spaCy, \textit{Fine-tuning}, \textit{Causal Probing}}
+\cvitem{Experimentación}{MLflow, WandB, pandas, matplotlib, BERTScore, ROUGE-L, BLEU, chrF++, TED}
+\cvitem{Idiomas}{Español (Nativo), Ruso (C1 / Fluido), Inglés (Fluido), Portugués (Fluido)}
+
+\end{document}
