@@ -14,9 +14,6 @@
 # PDFs compilados en cv-latex (los publicados viven en assets/)
 cv-latex/**/*.pdf
 
-# Carpetas auxiliares o borradores locales en cv-latex
-cv-latex/experiencian/
-
 # Archivos del sistema y editores
 .DS_Store
 Thumbs.db
