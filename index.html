@@ -1,16 +1,41 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Хуан Карлос Туеста Льаха — NLP-исследователь и ML-инженер">
+  <meta name="description" content="Juan Carlos Tuesta Llaja — NLP researcher and ML engineer (MIPT M.Sc.): Transformer interpretability, behavioral auditing and syntactic control of language models.">
+  <meta name="author" content="Juan Carlos Tuesta Llaja">
+  <link rel="canonical" href="https://pascaltll.github.io/">
 
-  <meta property="og:title" content="Хуан Карлос Туеста Льаха | NLP-исследователь">
-  <meta property="og:description" content="Выпускник магистратуры МФТИ: интерпретируемость трансформеров, поведенческий аудит и синтаксический контроль.">
+  <!-- Open Graph (LinkedIn, WhatsApp, Telegram, Facebook) -->
   <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Juan Carlos Tuesta Llaja">
+  <meta property="og:title" content="Juan Carlos Tuesta Llaja | NLP Researcher & ML Engineer">
+  <meta property="og:description" content="MIPT M.Sc. graduate working on Transformer interpretability, behavioral auditing and syntactic control. Author of AESOP-RU (Springer Nature, 2026).">
   <meta property="og:url" content="https://pascaltll.github.io/">
+  <meta property="og:image" content="https://pascaltll.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Juan Carlos Tuesta Llaja — NLP / LLM Researcher">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_PE">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="profile:first_name" content="Juan Carlos">
+  <meta property="profile:last_name" content="Tuesta Llaja">
 
-  <title id="page-title">Хуан Карлос Туеста Льаха | NLP-исследователь</title>
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juan Carlos Tuesta Llaja | NLP Researcher & ML Engineer">
+  <meta name="twitter:description" content="Transformer interpretability, behavioral auditing and syntactic control of language models.">
+  <meta name="twitter:image" content="https://pascaltll.github.io/assets/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0d1117">
+
+  <title id="page-title">Juan Carlos Tuesta Llaja | NLP Researcher</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,6 +47,7 @@
       <div class="lang-switch" role="group" aria-label="Language switcher">
         <button type="button" id="btn-ru" class="lang-btn active" onclick="setLanguage('ru')">RU</button>
         <button type="button" id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
+        <button type="button" id="btn-es" class="lang-btn" onclick="setLanguage('es')">ES</button>
       </div>
     </div>
 
@@ -34,6 +60,7 @@
     <div class="contact-links">
       <a href="mailto:jctuestaa@gmail.com" class="btn" data-i18n="btnEmail">Почта</a>
       <a href="https://github.com/pascaltll" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="btnGithub">GitHub</a>
+      <a href="https://www.linkedin.com/in/tuesta/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="btnLinkedin">LinkedIn</a>
       <a href="https://t.me/jc_tuesta" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="btnTelegram">Telegram</a>
       <a id="cv-download-btn" href="assets/cv_ru.pdf" class="btn btn-accent" download data-i18n="btnCv">Скачать резюме (PDF)</a>
     </div>
@@ -196,6 +223,7 @@
         bio: "Специализируюсь на <strong>интерпретируемости моделей</strong>, <strong>поведенческом аудите</strong> и <strong>синтаксическом контроле</strong> трансформерных языковых моделей. Автор фреймворка AESOP-RU для анализа причинно-следственных нарушений в авторегрессивных и маскированных архитектурах.",
         btnEmail: "Почта",
         btnGithub: "GitHub",
+        btnLinkedin: "LinkedIn",
         btnTelegram: "Telegram",
         btnCv: "Скачать резюме (PDF)",
         cvVariantLabel: "Вариант резюме:",
@@ -227,7 +255,7 @@
         note3Item1: "<strong>Understanding Deep Learning</strong> (Prince) — отличная интуиция по динамике внимания.",
         note3Item2: "<strong>Speech and Language Processing</strong> (Jurafsky & Martin) — фундаментальный справочник по формальным грамматикам.",
         footer: "© 2026 Хуан Карлос Туеста Льаха • Размещено на GitHub Pages",
-      	secAch: "Достижения и признание",
+        secAch: "Достижения и признание",
         ach1Badge: "Конференция • 2026",
         ach1PdfBtn: "Открыть PDF (#047)",
         ach1Title: "Устный доклад на XXVIII международной конференции «Нейроинформатика-2026»",
@@ -241,6 +269,7 @@
         bio: "Specializing in <strong>model interpretability</strong>, <strong>behavioral auditing</strong>, and <strong>syntactic control</strong> of Transformer-based language models. Author of the AESOP-RU framework for causal disruption analysis across autoregressive and masked architectures.",
         btnEmail: "Email",
         btnGithub: "GitHub",
+        btnLinkedin: "LinkedIn",
         btnTelegram: "Telegram",
         btnCv: "Download CV (PDF)",
         cvVariantLabel: "CV version:",
@@ -277,16 +306,62 @@
         ach1PdfBtn: "Open PDF (#047)",
         ach1Title: "Oral Presentation at XXVIII International Conference Neuroinformatics-2026",
         ach1Venue: "Presentation on the <strong>AESOP-RU</strong> framework (Dolgoprudny, MIPT) accompanying publication in the Springer Nature volume (<em>Studies in Computational Intelligence</em>, ISBN: <code>978-3-032-43720-4</code>). Paper #<code>047</code> document available as PDF.",
+      },
+      es: {
+        pageTitle: "Juan Carlos Tuesta Llaja | Investigador en NLP",
+        badge: "Investigador NLP / LLM",
+        name: "Juan Carlos Tuesta Llaja",
+        subtitle: "Máster en Informática e Ingeniería Computacional • MIPT",
+        bio: "Especializado en <strong>interpretabilidad de modelos</strong>, <strong>auditoría conductual</strong> y <strong>control sintáctico</strong> de modelos de lenguaje basados en Transformers. Autor del framework AESOP-RU para el análisis de perturbaciones causales en arquitecturas autorregresivas y enmascaradas.",
+        btnEmail: "Correo",
+        btnGithub: "GitHub",
+        btnLinkedin: "LinkedIn",
+        btnTelegram: "Telegram",
+        btnCv: "Descargar CV (PDF)",
+        cvVariantLabel: "Versión del CV:",
+        cvGeneral: "General",
+        cvResearch: "Investigación",
+        cvEngineering: "Ingeniería",
+        secProject: "Proyecto de investigación principal",
+        projTitle: "AESOP-RU: Framework de auditoría mediante paráfrasis sintácticas",
+        projMeta: "MIPT y FRC CSC RAS (2024 – 2026) | Directores: N.V. Chudova, D.A. Devyatkin",
+        projPill: "Framework",
+        projDesc: "Diseñé y entrené <strong>AESOP-RU</strong>, una arquitectura <code>ru-BART-large</code> ajustada con una función de pérdida enmascarada (masked loss) que impone restricciones de la gramática de dependencias SynTagRus. Genera paráfrasis con control sintáctico fino sin alterar el significado léxico, sobre un corpus de ~815,5 mil pares de oraciones.",
+        secPubs: "Publicaciones",
+        pub1Badge: "Publicado • Presentación oral",
+        pub1Venue: "En: <em>Advances in Neural Computation, Machine Learning, and Cognitive Research X</em>, <em>Studies in Computational Intelligence</em>, Springer Nature (2026). eBook ISBN: <code>978-3-032-43720-4</code> • Print ISBN: <code>978-3-032-43719-8</code> • Presentado en <strong>Neuroinformatics-2026</strong> (Dolgoprudny).",
+        pub2Badge: "Artículo de revista",
+        pub2Venue: "<em>ИТиВС РАН</em>, número 4, 2026.",
+        citeBtn: "Citar (BibTeX)",
+        copiedBtn: "¡Copiado!",
+        secNotes: "Notas y materiales de investigación",
+        note1Title: "Ideas de investigación actuales",
+        note1Intro: "Hipótesis y borradores que estoy explorando en mi laboratorio local:",
+        note1Item1: "Mapeo de las rutas causales de dependencia sintáctica en decodificadores causales frente a codificadores enmascarados.",
+        note1Item2: "Perturbaciones gramaticales adversarias congelando las primeras capas de los Transformers.",
+        note2Title: "Base de estudio",
+        note2Item1: "<strong>Transformer Circuit Thread</strong> (Anthropic) — ingeniería inversa de circuitos de inducción.",
+        note2Item2: "<strong>Representation Engineering</strong> (Zou et al.) — vectores de conceptos y control de activaciones.",
+        note2Item3: "<strong>SynTagRus Guidelines</strong> — anotación de dependencias sintácticas del ruso.",
+        note3Title: "Lecturas recomendadas",
+        note3Item1: "<strong>Understanding Deep Learning</strong> (Prince) — excelente intuición sobre la dinámica de la atención.",
+        note3Item2: "<strong>Speech and Language Processing</strong> (Jurafsky & Martin) — la referencia fundamental sobre gramáticas formales.",
+        footer: "© 2026 Juan Carlos Tuesta Llaja • Alojado en GitHub Pages",
+        secAch: "Logros y reconocimientos",
+        ach1Badge: "Conferencia • 2026",
+        ach1PdfBtn: "Abrir PDF (#047)",
+        ach1Title: "Presentación oral en la XXVIII Conferencia Internacional Neuroinformatics-2026",
+        ach1Venue: "Presentación del framework <strong>AESOP-RU</strong> (Dolgoprudny, MIPT) junto con su publicación en el volumen de Springer Nature (<em>Studies in Computational Intelligence</em>, ISBN: <code>978-3-032-43720-4</code>). El documento de la ponencia #<code>047</code> está disponible en PDF.",
       }
     };
 
-    let currentLang = "ru";
+    let currentLang = "en";
     let currentVariant = "general";
 
     const cvFiles = {
-      general: { ru: "assets/cv_ru.pdf", en: "assets/cv_en.pdf" },
-      research: { ru: "assets/cv_research_ru.pdf", en: "assets/cv_research_en.pdf" },
-      engineering: { ru: "assets/cv_engineering_ru.pdf", en: "assets/cv_engineering_en.pdf" }
+      general: { ru: "assets/cv_ru.pdf", en: "assets/cv_en.pdf", es: "assets/cv_es.pdf" },
+      research: { ru: "assets/cv_research_ru.pdf", en: "assets/cv_research_en.pdf", es: "assets/cv_research_es.pdf" },
+      engineering: { ru: "assets/cv_engineering_ru.pdf", en: "assets/cv_engineering_en.pdf", es: "assets/cv_engineering_es.pdf" }
     };
 
     function updateCvLink() {
@@ -311,8 +386,12 @@
 
       document.documentElement.lang = lang;
       document.getElementById("page-title").textContent = dict.pageTitle;
-      document.getElementById("btn-ru").classList.toggle("active", lang === "ru");
-      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      ["ru", "en", "es"].forEach((code) => {
+        const btn = document.getElementById("btn-" + code);
+        btn.classList.toggle("active", code === lang);
+        btn.setAttribute("aria-pressed", String(code === lang));
+      });
+      try { localStorage.setItem("lang", lang); } catch (e) {}
 
       updateCvLink();
 
@@ -346,6 +425,22 @@
         }, 2000);
       });
     }
+
+    // Idioma inicial: elección guardada > idioma del navegador > inglés
+    function detectLanguage() {
+      try {
+        const saved = localStorage.getItem("lang");
+        if (saved && translations[saved]) return saved;
+      } catch (e) {}
+      const prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      for (const pref of prefs) {
+        const code = String(pref).toLowerCase().slice(0, 2);
+        if (translations[code]) return code;
+      }
+      return "en";
+    }
+
+    setLanguage(detectLanguage());
   </script>
 </body>
 </html>

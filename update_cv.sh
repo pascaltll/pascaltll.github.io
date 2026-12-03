@@ -13,10 +13,13 @@ bash "$CV_DIR/compile.sh"
 PDFS=(
   cv_en.pdf
   cv_ru.pdf
+  cv_es.pdf
   research/cv_research_en.pdf
   research/cv_research_ru.pdf
+  research/cv_research_es.pdf
   engineering/cv_engineering_en.pdf
   engineering/cv_engineering_ru.pdf
+  engineering/cv_engineering_es.pdf
 )
 
 for pdf in "${PDFS[@]}"; do
