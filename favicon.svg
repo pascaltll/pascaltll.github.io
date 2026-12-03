@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#0d1117"/>
-  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#58a6ff" stroke-width="3"/>
-  <text x="32" y="43" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#58a6ff">JC</text>
+  <style>
+    .bg { fill: #f7f4ed; } .fg { fill: #1d1b18; } .ac { fill: #8c1d18; }
+    @media (prefers-color-scheme: dark) { .bg { fill: #171614; } .fg { fill: #ece6da; } .ac { fill: #e2836f; } }
+  </style>
+  <rect class="bg" width="64" height="64" rx="8"/>
+  <text class="fg" x="31" y="45" text-anchor="middle" font-family="Source Serif 4, Georgia, Noto Serif, serif" font-size="34" font-weight="400" letter-spacing="-1">jc</text>
+  <rect class="ac" x="44" y="40" width="5" height="5"/>
 </svg>

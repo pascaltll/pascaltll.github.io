@@ -3,11 +3,14 @@
 Personal site of **Juan Carlos Tuesta Llaja**, NLP researcher and ML engineer (M.Sc., MIPT).
 Live at **https://pascaltll.github.io/**
 
-The site is a single static page (`index.html` + `style.css` + `js/black-hole-bg.js`) served by GitHub Pages. No build step is needed for the page itself.
+The site is a single static page (`index.html` + `style.css`) served by GitHub Pages. No build step is needed for the page itself.
+
+Design: "paper + Swiss" — warm paper background, Source Serif 4 / Source Sans 3 / IBM Plex Mono (Google Fonts, Cyrillic included), a 12-column grid and index-style rows. Light and dark themes: the page follows the system setting, and the header button overrides it (remembered in `localStorage`).
 
 ## Features
 
 - Three languages: English, Spanish and Russian. The initial language follows the visitor's browser settings, and a manual choice is remembered (`localStorage`).
+- Light/dark theme toggle.
 - Downloadable CVs in three versions (General / Research / Engineering) for each language.
 - Publications with one-click BibTeX copy, conference materials and research notes.
 - Open Graph / Twitter metadata and a preview image (`assets/og-image.png`) for link previews.
@@ -16,7 +19,8 @@ The site is a single static page (`index.html` + `style.css` + `js/black-hole-bg
 
 ```
 index.html, style.css      Page and styles (translations live in the <script> at the end of index.html)
-js/black-hole-bg.js        Animated ASCII background
+js/black-hole-bg.js        Animated ASCII black hole — not loaded by the page; kept for future use.
+                           To use it: add <div id="ascii-bg"></div> and <script src="js/black-hole-bg.js" defer></script>
 favicon.*, apple-touch-icon.png
 assets/                    Published files: CV PDFs, conference PDF, preview image
 cv-latex/                  LaTeX sources of the CVs (moderncv, XeLaTeX)
