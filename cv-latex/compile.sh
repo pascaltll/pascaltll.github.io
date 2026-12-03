@@ -3,27 +3,29 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-DIRS=("research" "engineering")
+# Los seis CV publicados (rutas relativas a cv-latex/, sin extensión)
+CVS=(
+  cv_en
+  cv_ru
+  research/cv_research_en
+  research/cv_research_ru
+  engineering/cv_engineering_en
+  engineering/cv_engineering_ru
+)
 
-for dir in "${DIRS[@]}"; do
-  [ -d "$dir" ] || continue
-  shopt -s nullglob
-  tex_files=("$dir"/*.tex)
-  shopt -u nullglob
-
-  for tex in "${tex_files[@]}"; do
-    base="$(basename "$tex" .tex)"
-    echo "==> Compilando $tex..."
-    xelatex -interaction=nonstopmode -halt-on-error -output-directory="$dir" "$tex" >/dev/null
-    xelatex -interaction=nonstopmode -halt-on-error -output-directory="$dir" "$tex" >/dev/null
-
-    # Limpia archivos auxiliares dentro de la subcarpeta dejando solo .tex y .pdf
-    rm -f "$dir/$base.aux" "$dir/$base.log" "$dir/$base.out" "$dir/$base.toc" "$dir/$base.fls" "$dir/$base.fdb_latexmk" "$dir/$base.synctex.gz"
-    echo "    OK -> $dir/$base.pdf"
+for cv in "${CVS[@]}"; do
+  dir="$(dirname "$cv")"
+  echo "==> Compilando $cv.tex..."
+  for _ in 1 2; do
+    if ! xelatex -interaction=nonstopmode -halt-on-error -output-directory="$dir" "$cv.tex" >/dev/null; then
+      echo "Error al compilar $cv.tex; revisa $cv.log" >&2
+      exit 1
+    fi
   done
-done
 
-# Opcional: sincronizar el CV de investigación en ruso con assets/cv_ru.pdf
-# cp -f research/cv_research_ru.pdf ../assets/cv_ru.pdf
+  # Limpia archivos auxiliares dejando solo .tex y .pdf
+  rm -f "$cv".{aux,log,out,toc,fls,fdb_latexmk,synctex.gz}
+  echo "    OK -> $cv.pdf"
+done
 
 echo "Compilación completa."
