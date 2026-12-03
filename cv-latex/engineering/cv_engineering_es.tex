@@ -7,7 +7,7 @@
 \moderncvstyle{classic}
 \moderncvcolor{blue}
 
-\usepackage[scale=0.86]{geometry}
+\usepackage[scale=0.90]{geometry}
 \usepackage{fontspec}
 \setmainfont{DejaVu Sans}
 \setsansfont{DejaVu Sans}
@@ -17,7 +17,7 @@
 %-----------------------------------------------------------------------------
 \name{Juan Carlos}{Tuesta Llaja}
 \title{Ingeniero ML / NLP Aplicado}
-\address{Moscú / Dolgoprudny}{Rusia}{}
+\address{Lima}{Perú}{}
 \phone[mobile]{+7~925~549-47-58}
 \email{jctuestaa@gmail.com}
 \social[telegram]{@jc\_tuesta}
@@ -29,7 +29,17 @@
 \setlength{\hintscolumnwidth}{2.4cm}
 \renewcommand{\labelitemi}{--}
 \AtBeginEnvironment{itemize}{\setlength{\itemsep}{1.5pt}}
-\renewcommand{\baselinestretch}{0.95}
+\renewcommand{\baselinestretch}{0.89}
+
+% Etiquetas de texto en vez de iconos (legibles por filtros ATS)
+\AtBeginDocument{%
+  \renewcommand*{\mobilephonesymbol}{Tel.:~}%
+  \renewcommand*{\emailsymbol}{Correo:~}%
+  \renewcommand*{\telegramsocialsymbol}{Telegram:~}%
+  \renewcommand*{\githubsocialsymbol}{GitHub:~}%
+}
+
+\renewcommand*{\namefont}{\fontsize{26}{30}\mdseries\upshape}
 
 \begin{document}
 \makecvtitle
@@ -37,16 +47,14 @@
 
 %-----------------------------------------------------------------------------
 \section{Perfil Profesional}
-\cvitem{}{Ingeniero de ML y NLP egresado de maestría del MIPT (2026) con experiencia en construcción de pipelines de datos, \textit{fine-tuning} de modelos Transformer y evaluación reproducible de sistemas de lenguaje. Desarrollé AESOP-RU sobre \texttt{ru-BART-large} con un corpus de 815,5 mil pares de oraciones y seguimiento en MLflow/WandB. Español nativo; fluido en ruso (C1), inglés y portugués.}
+\cvitem{}{Ingeniero de ML y NLP egresado de maestría del MIPT (2026) con experiencia en construcción de pipelines de datos, \textit{fine-tuning} de modelos Transformer y evaluación reproducible de sistemas de lenguaje. Desarrollé AESOP-RU sobre \texttt{ru-BART-large} con un corpus de 815,5 mil pares de oraciones y seguimiento en MLflow/WandB. Español nativo; fluido en ruso (C1), inglés y portugués. Disponible para trabajo remoto y reubicación.}
 
 %-----------------------------------------------------------------------------
 \section{Educación}
 
-\cventry{2024--2026}{M.Sc. en Matemática Aplicada e Informática (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{}
+\cventry{2024--2026}{M.Sc. en Informática e Ingeniería Computacional, perfil Matemática Aplicada e Informática (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Cursos: Lingüística Computacional y NLP, Visión por Computador, Aprendizaje por Refuerzo, Frameworks de Deep Learning. Optativa: Desarrollo Profesional en Python.}
 
-\cventry{2020--2024}{B.Sc. en Ciencias de la Computación (en inglés)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{}
-
-\cventry{2024--2025}{Reentrenamiento profesional: Desarrollo Profesional en Python (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Calificación: Programador (270 horas)}
+\cventry{2020--2024}{B.Sc. en Matemática Aplicada e Informática, perfil Ciencias de la Computación (en inglés)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Cursos: Machine Learning, Algoritmos y Estructuras de Datos, Bases de Datos, Computación Paralela y Distribuida, C++.}
 
 %-----------------------------------------------------------------------------
 \section{Experiencia Técnica y de Proyectos}
@@ -54,7 +62,7 @@
 \cventry{2024--2026}{Investigador / Ingeniero NLP (Proyecto AESOP-RU)}{MIPT / FRC CSC RAS}{Directores: N.V.~Chudova, D.A.~Devyatkin}{}{
 \begin{itemize}
 \item Diseñé y entrené modelos de generación controlada sobre ru-BART-large con función de pérdida enmascarada (\textit{masked loss}) para imponer restricciones sintácticas.
-\item Construí pipelines reproducibles de procesamiento lingüístico con Stanza (SynTagRus) y spaCy, incluyendo conversión de dependencias a estructura sintagmática ($\text{DS} \rightarrow \text{PS}$) y filtrado automático por entropía máxima de token.
+\item Construí pipelines reproducibles de procesamiento lingüístico con Stanza (SynTagRus) y spaCy, incluyendo conversión de dependencias a estructura sintagmática (DS $\rightarrow$ PS) y filtrado automático por entropía máxima de token.
 \item Procesé y estructuré un dataset de 815,5 mil pares de oraciones y automatice suites de evaluación sobre 7 arquitecturas Transformer (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT).
 \item Integré registro y trazabilidad de experimentos con MLflow y WandB utilizando métricas automáticas y estructurales (BERTScore, chrF++, ROUGE-L, BLEU y TED).
 \item Publiqué los resultados en Springer Nature (\textit{Studies in Computational Intelligence}, 2026) con presentación oral en Neuroinformatics-2026.

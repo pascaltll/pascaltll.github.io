@@ -7,7 +7,7 @@
 \moderncvstyle{classic}
 \moderncvcolor{blue}
 
-\usepackage[scale=0.85]{geometry}
+\usepackage[scale=0.90]{geometry}
 \usepackage{fontspec}
 \setmainfont{DejaVu Sans}
 \setsansfont{DejaVu Sans}
@@ -17,7 +17,7 @@
 %-----------------------------------------------------------------------------
 \name{Juan Carlos}{Tuesta Llaja}
 \title{NLP Researcher / ML Engineer}
-\address{Moscow / Dolgoprudny}{Russia}{}
+\address{Lima}{Peru}{}
 \phone[mobile]{+7~925~549-47-58}
 \email{jctuestaa@gmail.com}
 \social[telegram]{@jc\_tuesta}
@@ -28,7 +28,17 @@
 \setlength{\hintscolumnwidth}{2.3cm}
 \renewcommand{\labelitemi}{--}
 \AtBeginEnvironment{itemize}{\setlength{\itemsep}{0pt}}
-\renewcommand{\baselinestretch}{0.90}
+\renewcommand{\baselinestretch}{0.89}
+
+% Etiquetas de texto en vez de iconos (legibles por filtros ATS)
+\AtBeginDocument{%
+  \renewcommand*{\mobilephonesymbol}{Phone:~}%
+  \renewcommand*{\emailsymbol}{Email:~}%
+  \renewcommand*{\telegramsocialsymbol}{Telegram:~}%
+  \renewcommand*{\githubsocialsymbol}{GitHub:~}%
+}
+
+\renewcommand*{\namefont}{\fontsize{26}{30}\mdseries\upshape}
 
 \begin{document}
 \makecvtitle
@@ -36,16 +46,14 @@
 
 %-----------------------------------------------------------------------------
 \section{Summary}
-\cvitem{}{MIPT Master's graduate (2026) with a strong R\&D focus on NLP and Transformer interpretability. Developed AESOP-RU, a framework for syntactically-controlled text generation and behavioral model auditing. Experienced in the full research lifecycle from data parsing and curation to fine-tuning, experiment tracking, and publishing (Springer Nature). Seeking a Research Scientist or Applied NLP Engineer position. Native Spanish speaker; fluent in Russian, English, and Portuguese.}
+\cvitem{}{MIPT Master's graduate (2026) with a strong R\&D focus on NLP and Transformer interpretability. Developed AESOP-RU, a framework for syntactically-controlled text generation and behavioral model auditing. Experienced in the full research lifecycle from data parsing and curation to fine-tuning, experiment tracking, and publishing (Springer Nature). Seeking a Research Scientist or Applied NLP Engineer position. Native Spanish speaker; fluent in Russian, English, and Portuguese. Open to remote work and relocation.}
 
 %-----------------------------------------------------------------------------
 \section{Education}
 
-\cventry{2024--2026}{M.Sc. in Applied Mathematics and Computer Science (Taught in Russian)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{}
+\cventry{2024--2026}{M.Sc. in Informatics and Computer Engineering, profile: Applied Mathematics and Informatics (Taught in Russian)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{Coursework: Computational Linguistics and NLP, Computer Vision, Reinforcement Learning, Deep Learning Frameworks. Elective: Professional Python Development.}
 
-\cventry{2024--2025}{Professional Retraining: Professional Python Development (Taught in Russian)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{Qualification: Programmer (270 hours)}
-
-\cventry{2019--2024}{B.Sc. in Computer Science (Taught in English)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{}
+\cventry{2020--2024}{B.Sc. in Applied Mathematics and Informatics, profile: Computer Science (Taught in English)}{Moscow Institute of Physics and Technology (MIPT)}{}{}{Coursework: Machine Learning, Algorithms and Data Structures, Databases, Parallel and Distributed Computing, C++.}
 
 %-----------------------------------------------------------------------------
 \section{Research Experience}
