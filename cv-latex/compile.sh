@@ -3,14 +3,17 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-# Los seis CV publicados (rutas relativas a cv-latex/, sin extensión)
+# Los nueve CV publicados (rutas relativas a cv-latex/, sin extensión)
 CVS=(
   cv_en
   cv_ru
+  cv_es
   research/cv_research_en
   research/cv_research_ru
+  research/cv_research_es
   engineering/cv_engineering_en
   engineering/cv_engineering_ru
+  engineering/cv_engineering_es
 )
 
 for cv in "${CVS[@]}"; do

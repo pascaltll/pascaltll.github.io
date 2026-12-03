@@ -1,0 +1,87 @@
+%!TEX program = xelatex
+%-----------------------------------------------------------------------------
+% CV Juan Carlos Tuesta Llaja ML/NLP (general, español)
+%-----------------------------------------------------------------------------
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.90]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\setsansfont{DejaVu Sans}
+
+%-----------------------------------------------------------------------------
+% Datos personales
+%-----------------------------------------------------------------------------
+\name{Juan Carlos}{Tuesta Llaja}
+\title{Investigador en NLP / Ingeniero de ML}
+\address{Lima}{Perú}{}
+\email{jctuestaa@gmail.com}
+\social[telegram]{@jc\_tuesta}
+\social[github]{pascaltll}
+\social[linkedin]{tuesta}
+
+%-----------------------------------------------------------------------------
+% Ajuste visual equilibrado (1 página)
+%-----------------------------------------------------------------------------
+\setlength{\hintscolumnwidth}{2.3cm}
+\renewcommand{\labelitemi}{--}
+\AtBeginEnvironment{itemize}{\setlength{\itemsep}{0pt}}
+\renewcommand{\baselinestretch}{0.89}
+
+% Etiquetas de texto en vez de iconos (legibles por filtros ATS)
+\AtBeginDocument{%
+  \renewcommand*{\emailsymbol}{Correo:~}%
+  \renewcommand*{\telegramsocialsymbol}{Telegram:~}%
+  \renewcommand*{\githubsocialsymbol}{GitHub:~}%
+  \renewcommand*{\linkedinsocialsymbol}{LinkedIn:~}%
+}
+
+\renewcommand*{\namefont}{\fontsize{26}{30}\mdseries\upshape}
+
+\begin{document}
+\makecvtitle
+\vspace{-0.9cm}
+
+%-----------------------------------------------------------------------------
+\section{Resumen}
+\cvitem{}{Egresado de maestría del MIPT (2026) con un fuerte enfoque de I+D en NLP e interpretabilidad de modelos Transformer. Desarrollé AESOP-RU, un framework para generación de texto con control sintáctico y auditoría conductual de modelos. Experiencia en el ciclo completo de investigación: desde el análisis y curación de datos hasta el \textit{fine-tuning}, el seguimiento de experimentos y la publicación (Springer Nature). Busco un puesto de Research Scientist o Ingeniero de NLP aplicado. Español nativo; fluido en ruso, inglés y portugués. Disponible para trabajo remoto y reubicación.}
+
+%-----------------------------------------------------------------------------
+\section{Educación}
+
+\cventry{2024--2026}{M.Sc. en Informática e Ingeniería Computacional, perfil Matemática Aplicada e Informática (en ruso)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Cursos: Lingüística Computacional y NLP, Visión por Computador, Aprendizaje por Refuerzo, Frameworks de Deep Learning. Optativa: Desarrollo Profesional en Python.}
+
+\cventry{2020--2024}{B.Sc. en Matemática Aplicada e Informática, perfil Ciencias de la Computación (en inglés)}{Instituto de Física y Tecnología de Moscú (MIPT)}{}{}{Cursos: Machine Learning, Algoritmos y Estructuras de Datos, Bases de Datos, Computación Paralela y Distribuida, C++.}
+
+%-----------------------------------------------------------------------------
+\section{Experiencia de Investigación}
+
+\cventry{2024--2026}{Investigador en NLP (Proyecto AESOP-RU)}{MIPT / FRC CSC RAS}{Directores: N.V.~Chudova, D.A.~Devyatkin}{}{
+\begin{itemize}
+\item Desarrollé un método de generación controlada de paráfrasis sobre ru-BART-large con una función de pérdida enmascarada (\textit{masked loss}) para control sintáctico parcial.
+\item Implementé un pipeline de procesamiento con Stanza (modelo SynTagRus) para \textit{dependency parsing} y un algoritmo de conversión de estructura de dependencias a estructura sintagmática (DS $\rightarrow$ PS).
+\item Curé y anoté un corpus de 815,5 mil pares de oraciones con análisis sintáctico objetivo y filtrado automático por umbral de entropía máxima de token.
+\item Realicé \textit{causal probing} (auditoría conductual) en 7 clasificadores Transformer congelados (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT) para identificar vulnerabilidades arquitectónicas.
+\item Configuré el seguimiento experimental (MLflow/WandB) para evaluar calidad de generación y robustez con BERTScore, chrF++, ROUGE-L, BLEU y \textit{Tree Edit Distance} (TED).
+\item Demostré experimentalmente que los codificadores bidireccionales dependen fuertemente de rasgos léxicos, mientras que los decodificadores causales son críticamente vulnerables al ruido sintáctico en prefijos.
+\end{itemize}
+}
+
+%-----------------------------------------------------------------------------
+\section{Publicaciones}
+
+\cvitem{2026}{\textbf{AESOP-RU: Syntactically-Controlled Paraphrase Generation for Behavioral Auditing of Russian-Language Transformer Classifiers.} Tuesta Llaja, J.C., Chudova, N.V., Devyatkin, D.A. En: \textit{Advances in Neural Computation, Machine Learning, and Cognitive Research X}, \textit{Studies in Computational Intelligence}, Springer Nature (eBook ISBN: 978-3-032-43720-4; Print ISBN: 978-3-032-43719-8). Presentación oral, Neuroinformatics-2026, Dolgoprudny (VAK Nivel-1).}
+\cvitem{2026}{\textbf{Behavioral auditing of Russian-language Transformer classifiers under syntactic masking.} Tuesta Llaja, J.C., et al. \textit{ИТиВС РАН}, número 4 (VAK Nivel-3).}
+
+%-----------------------------------------------------------------------------
+\section{Habilidades Técnicas}
+
+\cvitem{ML / NLP}{Transformers (BART, BERT, GPT), \textit{Fine-tuning}, \textit{Causal Probing}, \textit{Syntactic Parsing}, \textit{Masked Language Modeling}}
+\cvitem{Stack Técnico}{Python, C++, SQL, PyTorch, Hugging Face (Transformers, Datasets, Accelerate), Stanza, spaCy, MLflow/WandB, pandas, matplotlib, Docker, Git}
+\cvitem{Evaluación}{BERTScore, ROUGE-L, BLEU, chrF++, \textit{Tree Edit Distance} (TED)}
+\cvitem{Idiomas}{Español (Nativo), Ruso (C1 / Fluido), Inglés (Fluido), Portugués (Fluido)}
+
+\end{document}
