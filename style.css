@@ -473,3 +473,64 @@ footer {
     transition: none !important;
   }
 }
+
+/* ---------- Impresión / "Guardar como PDF" ---------- */
+@media print {
+  :root,
+  [data-theme="dark"] {
+    --paper: #fff;
+    --ink: #000;
+    --body: #222;
+    --muted: #555;
+    --rule: #bbb;
+    --strong: #000;
+    --accent: #000;
+  }
+
+  body {
+    font-size: 11pt;
+    background: #fff;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .bar-ctrl,
+  .cvs {
+    display: none;
+  }
+
+  /* El bloque de CV no tiene sentido en papel: se oculta junto con su título */
+  section:has(.cvs) {
+    display: none;
+  }
+
+  h1 {
+    font-size: 40pt;
+    margin: 24pt 0 6pt;
+  }
+
+  .tagline {
+    margin-bottom: 18pt;
+  }
+
+  section {
+    margin-top: 22pt;
+    break-inside: avoid;
+  }
+
+  .row {
+    break-inside: avoid;
+  }
+
+
+  footer {
+    margin-top: 28pt;
+  }
+
+  @page {
+    margin: 16mm;
+  }
+}

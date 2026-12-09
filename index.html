@@ -37,12 +37,40 @@
   <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
 
   <title id="page-title">Juan Carlos Tuesta Llaja | NLP Researcher</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <!-- Fuentes alojadas en el propio sitio (sin peticiones a terceros) -->
+  <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-sans-3-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
   <script>
     try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://pascaltll.github.io/#person",
+    "name": "Juan Carlos Tuesta Llaja",
+    "alternateName": "Хуан Карлос Туеста Льаха",
+    "url": "https://pascaltll.github.io/",
+    "image": "https://pascaltll.github.io/assets/og-image.png",
+    "email": "mailto:tuesta.lx@phystech.edu",
+    "jobTitle": "NLP Researcher & Machine Learning Engineer",
+    "description": "NLP researcher and ML engineer (M.Sc., MIPT): Transformer interpretability, behavioral auditing and syntactic control of language models.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Moscow Institute of Physics and Technology (MIPT)",
+      "url": "https://mipt.ru/en/"
+    },
+    "knowsAbout": ["Natural language processing", "Transformer interpretability", "Behavioral auditing of language models", "Syntactic paraphrase generation", "Machine learning"],
+    "knowsLanguage": ["es", "ru", "en", "pt"],
+    "sameAs": [
+      "https://github.com/pascaltll",
+      "https://www.linkedin.com/in/tuesta/",
+      "https://t.me/jc_tuesta"
+    ]
+  }
   </script>
 </head>
 <body>
@@ -105,6 +133,7 @@
               <p data-i18n-html="pub1Desc">Tuesta Llaja, Chudova, Devyatkin. <i>Studies in Computational Intelligence</i>, Springer Nature. Oral presentation, Neuroinformatics-2026.</p>
             </div>
             <div class="side">
+              <a href="https://link.springer.com/chapter/10.1007/978-3-032-43720-4_19" target="_blank" rel="noopener noreferrer">Springer</a> ·
               <button type="button" onclick="copyBibtex('bib1', this)">BibTeX</button> ·
               <a href="assets/neuroinformatics_2026_047.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
             </div>
@@ -129,6 +158,8 @@
   year={2026},
   publisher={Springer Nature},
   isbn={978-3-032-43720-4},
+  doi={10.1007/978-3-032-43720-4_19},
+  url={https://link.springer.com/chapter/10.1007/978-3-032-43720-4_19},
   note={Presented at XXVIII International Conference Neuroinformatics-2026, Dolgoprudny}
 }</pre>
         <pre id="bib2" class="hidden-bibtex">@article{tuesta2026behavioral,

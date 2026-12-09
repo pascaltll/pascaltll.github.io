@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title id="t">404 — Juan Carlos Tuesta Llaja</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <style>
+    .nf { min-height: 100vh; display: flex; flex-direction: column; }
+    .nf main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 72px 0; }
+    .nf .code { font: 400 14px var(--mono); color: var(--accent); }
+    .nf h1 { margin: 12px 0 18px; }
+    .nf p { font-size: 20px; color: var(--ink); max-width: 36ch; }
+    .nf a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+    .nf a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap nf">
+    <nav class="bar g" aria-label="Site">
+      <span class="bar-name">J.&thinsp;C. Tuesta Llaja</span>
+    </nav>
+    <main>
+      <span class="code">404</span>
+      <h1 id="h">Page not found</h1>
+      <p><span id="m">That address doesn’t exist on this site.</span> <a id="a" href="/">Back to the home page</a></p>
+    </main>
+  </div>
+  <script>
+    const tx = {
+      en: ["404 — Juan Carlos Tuesta Llaja", "Page not found", "That address doesn’t exist on this site.", "Back to the home page"],
+      es: ["404 — Juan Carlos Tuesta Llaja", "Página no encontrada", "Esa dirección no existe en este sitio.", "Volver al inicio"],
+      ru: ["404 — Хуан Карлос Туеста Льаха", "Страница не найдена", "Такого адреса на этом сайте нет.", "На главную"]
+    };
+    let l = null;
+    try { l = localStorage.getItem("lang"); } catch (e) {}
+    if (!tx[l]) l = (navigator.languages || [navigator.language || ""]).map((x) => String(x).slice(0, 2).toLowerCase()).find((x) => tx[x]) || "en";
+    const [title, h, m, a] = tx[l];
+    document.documentElement.lang = l;
+    document.getElementById("t").textContent = title;
+    document.getElementById("h").textContent = h;
+    document.getElementById("m").textContent = m;
+    document.getElementById("a").textContent = a;
+  </script>
+</body>
+</html>
