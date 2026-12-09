@@ -296,6 +296,15 @@ h2 .n {
   text-decoration: none;
 }
 
+.row.skill {
+  grid-template-columns: 96px minmax(0, 1fr);
+}
+
+.row.skill p {
+  margin-top: 0;
+  max-width: 70ch;
+}
+
 .row ul {
   list-style: none;
   margin-top: 4px;
@@ -432,7 +441,8 @@ footer {
     font-size: 18px;
   }
 
-  .row {
+  .row,
+  .row.skill {
     grid-template-columns: minmax(0, 1fr);
     padding: 14px 0 16px;
   }
