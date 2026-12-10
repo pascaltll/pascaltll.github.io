@@ -63,7 +63,7 @@
 \begin{itemize}
 \item Developed a controlled paraphrase generation method based on ru-BART-large utilizing a custom masked loss objective for partial syntactic control.
 \item Implemented an NLP text processing pipeline using Stanza (SynTagRus model) for dependency parsing and an algorithm for dependency-to-phrase structure (DS $\rightarrow$ PS) conversion.
-\item Curated and annotated a training dataset of 815.5k sentence pairs with target syntactic parsing, implementing automated filtering based on a token maximum entropy threshold.
+\item Curated a corpus of 815.5k sentence pairs and annotated an 81k-pair training subset with target syntactic parsing, implementing automated filtering based on a token maximum entropy threshold.
 \item Conducted causal probing (behavioral auditing) on 7 frozen Transformer classifiers (RuBERT, mBERT, DistilmBERT, RoBERTa, ruGPT-3, GPT-2, OPT) to identify vulnerabilities.
 \item Established an experiment pipeline (MLflow/WandB) to evaluate generation quality and model robustness using BERTScore, chrF++, ROUGE-L, BLEU, and Tree Edit Distance (TED).
 \item Experimentally demonstrated that bidirectional encoders rely on lexical features, whereas causal decoders are critically vulnerable to syntactic noise in prefixes.
