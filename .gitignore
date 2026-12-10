@@ -28,3 +28,6 @@ design-lab/
 
 # Ajustes locales de Claude Code
 .claude/settings.local.json
+
+# CVs dirigidos a una empresa concreta (no publicar)
+cv-latex/targeted/
