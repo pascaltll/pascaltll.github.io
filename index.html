@@ -122,9 +122,32 @@
         </div>
       </section>
 
-      <!-- 02 PUBLICACIONES -->
+      <!-- 02 PROYECTOS -->
       <section class="g">
-        <h2><span class="n">02</span><span data-i18n="secPubs">Publications</span></h2>
+        <h2><span class="n">02</span><span data-i18n="secProjects">Projects</span></h2>
+        <div class="rows">
+          <div class="row">
+            <div class="yr">2025</div>
+            <div>
+              <h3 data-i18n="p1Title">Compressing speech emotion models for edge devices</h3>
+              <p data-i18n="p1Desc">Large audio Transformers are too heavy for small devices, so I distilled WavLM and HuBERT into four compact CNNs and quantized them. The best one, RepVGG-A0, has about 18× fewer parameters than WavLM, takes 15 MB, runs in about 5 ms and raises recall (UAR) from 50.1% to 55.5% over training without a teacher (WavLM: 67.0%). Data: RAVDESS and IEMOCAP.</p>
+            </div>
+            <div class="side"><a href="https://github.com/pascaltll/Distillation" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+          </div>
+          <div class="row">
+            <div class="yr">2025</div>
+            <div>
+              <h3 data-i18n="p2Title">Languages Toolbox: a web service for language learning</h3>
+              <p data-i18n="p2Desc">FastAPI back end with user accounts (JWT), a personal vocabulary, speech-to-text with Whisper, grammar checking through LanguageTool and a Telegram bot. Database migrations with Alembic, tests with pytest, deployed with Docker Compose.</p>
+            </div>
+            <div class="side"><a href="https://github.com/pascaltll/Languages-Toolbox" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 PUBLICACIONES -->
+      <section class="g">
+        <h2><span class="n">03</span><span data-i18n="secPubs">Publications</span></h2>
         <div class="rows">
           <div class="row">
             <div class="yr">2026</div>
@@ -171,9 +194,9 @@
 }</pre>
       </section>
 
-      <!-- 03 HABILIDADES -->
+      <!-- 04 HABILIDADES -->
       <section class="g">
-        <h2><span class="n">03</span><span data-i18n="secSkills">Skills</span></h2>
+        <h2><span class="n">04</span><span data-i18n="secSkills">Skills</span></h2>
         <div class="rows">
           <div class="row skill">
             <div class="yr" data-i18n="skLbl1">ML / NLP</div>
@@ -194,9 +217,9 @@
         </div>
       </section>
 
-      <!-- 04 EDUCACIÓN -->
+      <!-- 05 EDUCACIÓN -->
       <section class="g">
-        <h2><span class="n">04</span><span data-i18n="secEdu">Education</span></h2>
+        <h2><span class="n">05</span><span data-i18n="secEdu">Education</span></h2>
         <div class="rows">
           <div class="row">
             <div class="yr">2024–26</div>
@@ -217,9 +240,9 @@
         </div>
       </section>
 
-      <!-- 05 CV -->
+      <!-- 06 CV -->
       <section class="g">
-        <h2><span class="n">05</span><span data-i18n="secCv">Curriculum vitae</span></h2>
+        <h2><span class="n">06</span><span data-i18n="secCv">Curriculum vitae</span></h2>
         <div class="rows">
           <div class="cvs">
             <a class="cv-link" data-variant="general" href="assets/cv_en.pdf" target="_blank" rel="noopener noreferrer"><b data-i18n="cvGeneral">General</b><span><span data-i18n="cvMeta">PDF · 1 page</span><em aria-hidden="true">↓</em></span></a>
@@ -229,9 +252,9 @@
         </div>
       </section>
 
-      <!-- 06 NOTAS -->
+      <!-- 07 NOTAS -->
       <section class="g">
-        <h2><span class="n">06</span><span data-i18n="secNotes">Notes</span></h2>
+        <h2><span class="n">07</span><span data-i18n="secNotes">Notes</span></h2>
         <div class="rows">
           <div class="row">
             <div class="yr" data-i18n="notesNow">now</div>
@@ -278,6 +301,11 @@
         projTitle: "AESOP-RU: auditing models with syntactic paraphrases",
         projDesc: "<i>ru-BART-large</i> fine-tuned with a masked-loss objective enforcing SynTagRus dependency constraints; 815.5k sentence pairs. Used to probe seven frozen classifiers: encoders lean on lexical cues, decoders break under syntactic noise.",
         projSide: "MIPT · FRC CSC RAS<br>with N.V. Chudova,<br>D.A. Devyatkin",
+        secProjects: "Projects",
+        p1Title: "Compressing speech emotion models for edge devices",
+        p1Desc: "Large audio Transformers are too heavy for small devices, so I distilled WavLM and HuBERT into four compact CNNs and quantized them. The best one, RepVGG-A0, has about 18× fewer parameters than WavLM, takes 15 MB, runs in about 5 ms and raises recall (UAR) from 50.1% to 55.5% over training without a teacher (WavLM: 67.0%). Data: RAVDESS and IEMOCAP.",
+        p2Title: "Languages Toolbox: a web service for language learning",
+        p2Desc: "FastAPI back end with user accounts (JWT), a personal vocabulary, speech-to-text with Whisper, grammar checking through LanguageTool and a Telegram bot. Database migrations with Alembic, tests with pytest, deployed with Docker Compose.",
         secPubs: "Publications",
         pub1Desc: "Tuesta Llaja, Chudova, Devyatkin. <i>Studies in Computational Intelligence</i>, Springer Nature. Oral presentation, Neuroinformatics-2026.",
         pub2Desc: "Tuesta Llaja et al. <i>ИТиВС РАН</i>, no. 4.",
@@ -324,6 +352,11 @@
         projTitle: "AESOP-RU: auditoría de modelos con paráfrasis sintácticas",
         projDesc: "<i>ru-BART-large</i> ajustado con una función de pérdida enmascarada que impone restricciones de dependencias SynTagRus; 815,5 mil pares de oraciones. Con él audité siete clasificadores congelados: los codificadores se apoyan en pistas léxicas y los decodificadores fallan ante el ruido sintáctico.",
         projSide: "MIPT · FRC CSC RAS<br>con N.V. Chudova<br>y D.A. Devyatkin",
+        secProjects: "Proyectos",
+        p1Title: "Compresión de modelos de emociones en voz para dispositivos pequeños",
+        p1Desc: "Los Transformers de audio son demasiado pesados para dispositivos pequeños, así que destilé WavLM y HuBERT en cuatro CNN compactas y las cuanticé. La mejor, RepVGG-A0, tiene unas 18 veces menos parámetros que WavLM, ocupa 15 MB, responde en unos 5 ms y sube el recall (UAR) de 50,1 % a 55,5 % frente a entrenarla sin maestro (WavLM: 67,0 %). Datos: RAVDESS e IEMOCAP.",
+        p2Title: "Languages Toolbox: servicio web para aprender idiomas",
+        p2Desc: "Back end en FastAPI con cuentas de usuario (JWT), vocabulario personal, transcripción de voz con Whisper, corrección gramatical con LanguageTool y un bot de Telegram. Migraciones con Alembic, pruebas con pytest y despliegue con Docker Compose.",
         secPubs: "Publicaciones",
         pub1Desc: "Tuesta Llaja, Chudova, Devyatkin. <i>Studies in Computational Intelligence</i>, Springer Nature. Presentación oral en Neuroinformatics-2026.",
         pub2Desc: "Tuesta Llaja et al. <i>ИТиВС РАН</i>, n.º 4.",
@@ -370,6 +403,11 @@
         projTitle: "AESOP-RU: аудит моделей с помощью синтаксических перефразирований",
         projDesc: "<i>ru-BART-large</i>, дообученная с маскированной функцией потерь под ограничения зависимостей SynTagRus; 815,5 тыс. пар предложений. С её помощью проверены семь замороженных классификаторов: энкодеры опираются на лексику, декодеры ломаются от синтаксического шума.",
         projSide: "МФТИ · ФИЦ ИУ РАН<br>науч. рук. Н.В. Чудова,<br>Д.А. Девяткин",
+        secProjects: "Проекты",
+        p1Title: "Сжатие моделей распознавания эмоций в речи для edge-устройств",
+        p1Desc: "Большие аудиотрансформеры слишком тяжелы для небольших устройств, поэтому я дистиллировал WavLM и HuBERT в четыре компактные CNN и квантовал их. Лучшая, RepVGG-A0, содержит примерно в 18 раз меньше параметров, чем WavLM, занимает 15 МБ, работает около 5 мс и повышает UAR с 50,1% до 55,5% по сравнению с обучением без учителя (WavLM: 67,0%). Данные: RAVDESS и IEMOCAP.",
+        p2Title: "Languages Toolbox: веб-сервис для изучения языков",
+        p2Desc: "Бэкенд на FastAPI: учётные записи (JWT), личный словарь, распознавание речи с Whisper, проверка грамматики через LanguageTool и Telegram-бот. Миграции Alembic, тесты pytest, развёртывание в Docker Compose.",
         secPubs: "Публикации",
         pub1Desc: "Tuesta Llaja, Chudova, Devyatkin. <i>Studies in Computational Intelligence</i>, Springer Nature. Устный доклад, Нейроинформатика-2026.",
         pub2Desc: "Tuesta Llaja et al. <i>ИТиВС РАН</i>, выпуск 4.",
